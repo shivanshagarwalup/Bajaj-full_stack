@@ -24,7 +24,7 @@ function App() {
         parsed = input.replace(/[\[\]"]/g, '').split(',').map(s => s.trim()).filter(Boolean)
       }
 
-      let res = await fetch('http://localhost:5000/bfhl', {
+      let res = await fetch('https://bajaj-full-stack-1z23.onrender.com', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ data: parsed })
